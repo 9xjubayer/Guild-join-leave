@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guild Management System</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 400px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            text-align: center;
+            color: #1a73e8;
+            margin-top: 0;
+        }
+        .input-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+        .btn-join { background-color: #28a745; }
+        .btn-leave { background-color: #dc3545; }
+        button:hover { opacity: 0.9; }
+        hr { border: 0; border-top: 1px solid #eee; margin: 20px 0; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>🤝 Join Guild</h2>
+        <form action="http://guild-info-danger.vercel.app/join" method="GET">
+            <div class="input-group">
+                <label>Guild ID:</label>
+                <input type="text" name="guild_id" placeholder="Enter Guild ID" required>
+            </div>
+            <div class="input-group">
+                <label>Guest UID:</label>
+                <input type="text" name="uid" placeholder="Enter Guest UID" required>
+            </div>
+            <div class="input-group">
+                <label>Password:</label>
+                <input type="password" name="password" placeholder="Enter Password" required>
+            </div>
+            <button type="submit" class="btn-join">Join Now</button>
+        </form>
+    </div>
+
+    <div class="container">
+        <h2>🚪 Leave Guild</h2>
+        <form action="http://guild-info-danger.vercel.app/leave" method="GET">
+            <div class="input-group">
+                <label>Guild ID:</label>
+                <input type="text" name="guild_id" placeholder="Enter Guild ID" required>
+            </div>
+            <div class="input-group">
+                <label>Guest UID:</label>
+                <input type="text" name="uid" placeholder="Enter Guest UID" required>
+            </div>
+            <div class="input-group">
+                <label>Password:</label>
+                <input type="password" name="password" placeholder="Enter Password" required>
+            </div>
+            <button type="submit" class="btn-leave">Leave Now</button>
+        </form>
+    </div>
+
+</body>
+</html>
